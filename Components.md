@@ -12,6 +12,7 @@ Components I need for a new interface (refactoring)
   * Zebra
   * Column color
   * Horizontal/vertical scroller
+  * Sticky columns
 * List with nested items (icon, text, link)
 * Collapsible block
 * Dialog
